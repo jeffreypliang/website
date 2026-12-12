@@ -3,7 +3,7 @@ import { execFileSync } from "node:child_process";
 
 const lastUpdated = execFileSync(
   "git",
-  ["log", "-1", "--format=%cd", "--date=format:%B %Y"],
+  ["log", "-1", "--format=%cd", "--date=format:%B %Y", "--", "src/pages", "src/images"],
   { encoding: "utf8" },
 ).trim();
 ---
